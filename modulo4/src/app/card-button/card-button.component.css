@@ -1,0 +1,7 @@
+.card__button {
+    background-color: #fff;
+    color: #6f768b;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
